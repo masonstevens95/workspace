@@ -1,6 +1,6 @@
 {
   "model_profile": "balanced",
-  "commit_docs": true,
+  "commit_docs": false,
   "parallelization": true,
   "search_gitignored": false,
   "brave_search": false,
@@ -49,5 +49,10 @@
   "agent_skills": {},
   "claude_md_path": "./CLAUDE.md",
   "mode": "yolo",
-  "granularity": "standard"
+  "granularity": "standard",
+  "planning": {
+    "sub_repos": [
+      "pr-reader-extension"
+    ]
+  }
 }
